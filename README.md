@@ -28,7 +28,7 @@ Built with Python, HTML, CSS, JavaScript, and PostgreSQL, with a focus on real-t
 
 A Python-based voice assistant designed to process voice commands and perform automated tasks through speech interaction.
 
-### Python Games Collection
+### Arcade Collection
 
 A collection of Python games built while exploring programming fundamentals, logic, and interactive application development.
 
