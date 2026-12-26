@@ -1,4 +1,4 @@
-# Archit
+# Archit Sharma
 
 **Computer Science Engineering Student | Developer | Cybersecurity & AI**
 
